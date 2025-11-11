@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-devcrew5/",
+    "build": "vite build --base=/html-css_124_Iry-naO/",
     "preview": "vite preview"
   },
   "devDependencies": {
